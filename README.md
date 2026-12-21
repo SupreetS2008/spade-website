@@ -1,0 +1,57 @@
+# SPADE Website
+
+The website for **SPADE — Student Project Association for Developing Engineers** at Texas A&M University.
+
+A single-page, smooth-scrolling site in SPADE's colors (orange `#F73904`, near-black `#0B0B0B`, white), with a playing-card theme built around the SPADE logo.
+
+## Sections
+
+1. **Hero:** the SPADE wordmark with a glowing outline spade and falling cards
+2. **Mission:** the club mission statement
+3. **How we work:** the five meeting types (Concept, Training, Design, Build, Evaluation)
+4. **Project 1:** RC Truck with Robotic Arm, with drag-to-spin 3D models and the project timeline
+5. **Officers:** playing cards that flip to show contact info
+6. **Join:** link to the SPADE Discord
+
+## Tech
+
+- [Vite](https://vite.dev) + React + TypeScript
+- [Tailwind CSS](https://tailwindcss.com) v4
+- [Lenis](https://lenis.darkroom.engineering) for smooth scrolling
+- [Motion](https://motion.dev) for animation
+- `FlipCard` and `Dither` components from [React Bits](https://reactbits.dev)
+
+## Run it locally
+
+Requires Node 20 or newer.
+
+```bash
+npm install
+npm run dev
+```
+
+Then open http://localhost:5173.
+
+## Build
+
+```bash
+npm run build
+```
+
+The finished site is written to `dist/`.
+
+## Editing content
+
+All text lives in [`src/lib/content.ts`](src/lib/content.ts): the mission, meeting types, project specs, timeline, officers and the Discord link. To add an officer's email, set the `email` field on that officer; cards without one link to the Discord instead.
+
+Images are in `public/brand/`.
+
+## Deploying to GitHub Pages
+
+This repo includes a workflow (`.github/workflows/deploy.yml`) that builds and publishes the site on every push to `main`.
+
+1. Push this repo to GitHub.
+2. In the repo, go to **Settings → Pages** and set **Source** to **GitHub Actions**.
+3. Push to `main` (or run the workflow from the **Actions** tab).
+
+The site will be live at `https://<your-username>.github.io/<repo-name>/`.

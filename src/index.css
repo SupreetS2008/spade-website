@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+/* SPADE theme: orange #F73904, near-black #0B0B0B, white */
+@theme {
+  --color-spade: #F73904;
+  --color-spade-soft: #ff6a3d;
+  --color-ink: #0B0B0B;
+  --color-ink-2: #141414;
+  --color-ink-3: #1d1d1d;
+  --color-bone: #ffffff;
+  /* Display: Bodoni Moda, the closest match to the SPADE logo lettering. Everything else: plain system sans. */
+  --font-display: "Bodoni Moda", "Didot", ui-serif, serif;
+  --font-sans: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --font-mono: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
+
+html { background: var(--color-ink); color: #fff; }
+html.lenis, html.lenis body { height: auto; }
+.lenis.lenis-smooth { scroll-behavior: auto !important; }
+.lenis.lenis-stopped { overflow: hidden; }
+body { font-family: var(--font-sans); -webkit-font-smoothing: antialiased; overflow-x: hidden; }
+::selection { background: var(--color-spade); color: #fff; }
+
+/* hide native cursor on fine pointers when the custom cursor is mounted */
+@media (pointer: fine) {
+  html.has-smooth-cursor, html.has-smooth-cursor * { cursor: none !important; }
+}
+
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .001ms !important; transition-duration: .001ms !important; }
+}
