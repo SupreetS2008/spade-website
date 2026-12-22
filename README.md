@@ -6,7 +6,7 @@ A responsive website for **SPADE — Student Project Association for Developing 
 
 [![Website checks](https://github.com/SupreetS2008/spade-website/actions/workflows/ci.yml/badge.svg)](https://github.com/SupreetS2008/spade-website/actions/workflows/ci.yml)
 
-![SPADE website preview](https://raw.githubusercontent.com/SupreetS2008/SupreetS2008/main/assets/projects/spade.jpg)
+![SPADE website screenshot](docs/spade-ui-01.jpg)
 
 A single-page, smooth-scrolling site in SPADE's colors (orange `#F73904`, near-black `#0B0B0B`, white), with a playing-card theme built around the SPADE logo.
 
