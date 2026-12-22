@@ -1,6 +1,12 @@
 # SPADE Website
 
-The website for **SPADE — Student Project Association for Developing Engineers** at Texas A&M University.
+A responsive website for **SPADE — Student Project Association for Developing Engineers** at Texas A&M University, helping students discover projects, officers and ways to join.
+
+**[Live website](https://spade-tamu.github.io/)** · [Portfolio case study](https://supreets2008.github.io/engineering-portfolio/#project-spade)
+
+[![Website checks](https://github.com/SupreetS2008/spade-website/actions/workflows/ci.yml/badge.svg)](https://github.com/SupreetS2008/spade-website/actions/workflows/ci.yml)
+
+![SPADE website preview](https://raw.githubusercontent.com/SupreetS2008/SupreetS2008/main/assets/projects/spade.jpg)
 
 A single-page, smooth-scrolling site in SPADE's colors (orange `#F73904`, near-black `#0B0B0B`, white), with a playing-card theme built around the SPADE logo.
 
@@ -23,10 +29,12 @@ A single-page, smooth-scrolling site in SPADE's colors (orange `#F73904`, near-b
 
 ## Run it locally
 
-Requires Node 20 or newer.
+Requires Node.js 24 and npm. No API keys are needed.
 
 ```bash
-npm install
+git clone https://github.com/SupreetS2008/spade-website.git
+cd spade-website
+npm ci
 npm run dev
 ```
 
@@ -55,3 +63,16 @@ This repo includes a workflow (`.github/workflows/deploy.yml`) that builds and p
 3. Push to `main` (or run the workflow from the **Actions** tab).
 
 The site will be live at `https://<your-username>.github.io/<repo-name>/`.
+
+## Test
+
+```sh
+node --test tests/*.test.mjs
+npm run build
+```
+
+The regression checks cover project metadata, the five-stage project process, navigation and timeline consistency. The production build checks TypeScript and Vite compilation. The interactive site is a frontend portfolio and club-information site, not a robotics simulation.
+
+## Attribution and lessons
+
+The project combines original club branding/content with the React Bits components credited above. AI-assisted implementation was used; the site is organized around a single content module so club updates can be made without rewriting components. Next: expand accessibility and browser-level tests.
